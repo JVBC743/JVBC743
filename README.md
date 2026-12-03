@@ -19,7 +19,7 @@
 
 ## Perfil pessoal
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e profissional de T.I. com experiência prática em infraestrutura, redes e administração de ambientes Windows e Linux.
+Sou formado em Análise e Desenvolvimento de Sistemas e profissional de T.I. com experiência prática em infraestrutura, redes e administração de ambientes Windows e Linux.
 
 Minha experiência inclui administração de servidores Windows Server e Red Hat Enterprise Linux, ambientes virtualizados com VMware vSphere/ESXi, Active Directory, DHCP, Google Workspace e soluções de armazenamento. Também atuo com administração e configuração de equipamentos de rede Cisco, Huawei, HP e H3C, VLANs, access points e soluções como Cisco Wireless LAN Controller, Prime Infrastructure e Identity Services Engine.
 
